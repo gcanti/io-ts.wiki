@@ -8,6 +8,7 @@
 ## 1.9
 
 - New Feature: introduce DecodeError (new error model) + toDecodeError
+- New Feature: add TreeReporter
 - Deprecation + New Feature: deprecate tagged unions in favour of union
 - Deprecation + New Feature: deprecate RecursiveType in favour of `LazyType`?
 
