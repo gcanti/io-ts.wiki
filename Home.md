@@ -9,7 +9,7 @@
 
 - New Feature: introduce DecodeError (new error model) + toDecodeError
 - Deprecation + New Feature: deprecate tagged unions in favour of union
-- Deprecation + New Feature: deprecate RecursiveType in favour of `LazyType`
+- Deprecation + New Feature: deprecate RecursiveType in favour of `LazyType`?
 
 ## 2.0
 
